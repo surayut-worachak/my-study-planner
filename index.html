@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner</title>
+    <link rel="stylesheet" href="Home.css">
+    <script src="Home.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📚 Study Planner</h1>
+    <p class="subtitle">วางแผนการอ่านหนังสือให้ทันวันสอบ</p>
+
+    <!-- Countdown -->
+    <div class="card">
+        <h2>⏳ Countdown ถึงวันสอบ</h2>
+
+        <input type="date" id="examDate">
+        <button onclick="countdown()">คำนวณ</button>
+
+        <h3 id="countResult">เหลืออีก - วัน</h3>
+    </div>
+
+    <!-- Daily Hour -->
+    <div class="card">
+        <h2>📖 คำนวณเวลาที่ต้องอ่าน</h2>
+
+        <label>จำนวนบททั้งหมด</label>
+        <input type="number" id="chapters">
+
+        <label>อ่านได้เฉลี่ย (บท/ชั่วโมง)</label>
+        <input type="number" id="speed">
+
+        <button onclick="calculateHour()">
+            คำนวณ
+        </button>
+
+        <h3 id="hourResult"></h3>
+    </div>
+
+    <!-- Stopwatch -->
+    <div class="card">
+
+        <h2>⏱ จับเวลาอ่านหนังสือ</h2>
+
+        <div class="timer" id="timer">
+            00:00:00
+        </div>
+
+        <div class="btn-group">
+
+            <button onclick="startTimer()">Start</button>
+
+            <button onclick="stopTimer()">Stop</button>
+
+            <button onclick="resetTimer()">Reset</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
